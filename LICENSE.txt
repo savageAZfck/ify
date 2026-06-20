@@ -1,0 +1,11 @@
+Copyright © 2026 Adam Clark. All Rights Reserved.
+
+This software and all associated source code, documentation, and intellectual property (“Software”) are the exclusive property of Adam Clark.
+
+No license is granted for use, modification, reproduction, redistribution, public display, or commercial exploitation of this Software, in whole or in part, except by a written, signed commercial agreement with the copyright holder.
+
+The Software may be accessed or reviewed solely for purposes of demonstration, evaluation, or potential purchase by authorized clients and partners.
+
+Any unauthorized use, copying, modification, or distribution is strictly prohibited and may result in legal action.
+
+For sales, OEM, partnership, or licensing inquiries, contact: youremail@example.com
